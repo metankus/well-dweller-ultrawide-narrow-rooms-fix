@@ -1,10 +1,10 @@
 # Well Dweller Ultrawide Narrow Rooms Fix
 
-[![Download](https://img.shields.io/github/v/release/Kejczo/well-dweller-ultrawide-narrow-rooms-fix?label=download&style=flat-square)](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/total?style=flat-square)](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/releases)
+[![Download](https://img.shields.io/github/v/release/metankus/well-dweller-ultrawide-narrow-rooms-fix?label=download&style=flat-square)](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) [![Downloads](https://img.shields.io/github/downloads/metankus/well-dweller-ultrawide-narrow-rooms-fix/total?style=flat-square)](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases)
 
 An add-on for the **Well Dweller ultrawide fix** (SUWSF). On 21:9 screens that fix has two problems in rooms narrower than the view: the camera stays put while you climb in vertical time trials, and campfire / dialogue scenes are pushed to one side. This add-on fixes both; the picture stays as wide as the ultrawide fix makes it.
 
-**[Download the latest version](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/releases/latest)** (the `.zip` under Assets) and extract it into the game folder. Details below.
+**[Download the latest version](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases/latest)** (the `.zip` under Assets) and extract it into the game folder. Details below.
 
 ## What it fixes
 
@@ -57,4 +57,4 @@ Run `build.bat` (Visual Studio 2022 Build Tools, C++ x64); the result is
 
 ## More mods
 
-Other ultrawide fixes and mods: [Kejczo/Mods](https://github.com/Kejczo/Mods).
+Other ultrawide fixes and mods: [metankus/Mods](https://github.com/metankus/Mods).
